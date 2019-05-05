@@ -27,7 +27,7 @@ The code was developed with Matlab R2014b.
 
 ## Graphical User Interface 
 
-The Graphical User Interface (`main_gui.m`) is structured in five panels:
+The Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) is structured in five panels:
 
 ### Input data
 
