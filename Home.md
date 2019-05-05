@@ -4,16 +4,16 @@ Welcome to the CurvaturesProject wiki!
 
 The aim of the project is to provide a tool for (i) computing and (ii) comparing several curvature methods for triangle meshes. This is the software support of the paper _Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data_.
 
-The methods taken into account are: 
+The methods (see accompanying paper for references) taken into account are: 
 
-1. The Gauss-Bonnet scheme (1)
+1. The Gauss-Bonnet scheme (1) 
 2. The Gauss-Bonnet scheme (2)
 3. The Euler Theorem
 4. The Tensor Approach
-5. 
-6. 
-7. 
-8.
+5. Jet Fitting
+6. The Normal Cycle Method
+7. The Integral Approach
+8. 
 
 The package provides two functionalities:
 
