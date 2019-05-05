@@ -2,7 +2,7 @@ Welcome to the CurvaturesProject wiki!
 
 # General description
 
-The aim of the project is to provide a tool for (i) computing and (ii) comparing several curvature methods for triangle meshes. This is the software support of the paper_ Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data._
+The aim of the project is to provide a tool for (i) computing and (ii) comparing several curvature methods for triangle meshes. This is the software support of the paper Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data.
 
 The methods taken into account are:
 
