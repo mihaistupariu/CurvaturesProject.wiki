@@ -1,6 +1,6 @@
 Welcome to the CurvaturesProject wiki!
 
-# General description
+## General description
 
 The aim of the project is to provide a tool for (i) computing and (ii) comparing several curvature methods for triangle meshes. This is the software support of the paper _Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data_.
 
@@ -24,9 +24,9 @@ The code was developed with Matlab R2014b.
  
 
 
-# Graphical User Interface 
+## Graphical User Interface 
 
-## Main blocks of the GUI
+ Main blocks of the GUI
 
 ### The input block
 
@@ -34,4 +34,4 @@ The code was developed with Matlab R2014b.
 
 ### Graphical representations
 
-# Code 
+## Code 
