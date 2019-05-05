@@ -4,16 +4,17 @@ Welcome to the CurvaturesProject wiki!
 
 The aim of the project is to provide a tool for (i) computing and (ii) comparing several curvature methods for triangle meshes. This is the software support of the paper _Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data_.
 
-The methods (see accompanying paper for references) taken into account are: 
+The methods implemented are (see the accompanying paper for references): 
 
 1. The Gauss-Bonnet scheme (1) 
 2. The Gauss-Bonnet scheme (2)
-3. The Euler Theorem
+3. The Euler Theorem 
 4. The Tensor Approach
 5. Jet Fitting
 6. The Normal Cycle Method
 7. The Integral Approach
-8. 
+
+Besides the methods for triangle meshes, the application provides values for curvatures for regular grids.
 
 The package provides two functionalities:
 
@@ -26,12 +27,16 @@ The code was developed with Matlab R2014b.
 
 ## Graphical User Interface 
 
- Main blocks of the GUI
+The Graphical User Interface (`main_gui.m`) is structured in five panels:
 
-### The input block
+### Input data
 
-### The correlations block
+### Parameters
 
-### Graphical representations
+### Curvatures
+
+### Correlations / Absolute Errors
+
+### Graphics
 
 ## Code 
