@@ -76,5 +76,4 @@ The Graphics panel enables both the representation of (i) the values of a single
 **Correlations / Absolute Errors**
 * One has to choose the type of curvature (Gaussian/mean) and the numerical descriptor considered (correlations / absolute errors). 
 * In the axes-system it is represented the variation of the descriptor for the levels of resolution indicated, by taking into account the methods considered for comparisons and the reference method. 
-***
-## 3. Code - main function for computing curvatures. 
+*** 
