@@ -71,9 +71,10 @@ The Graphics panel enables both the representation of (i) the values of a single
 * If the Integral Approach is envisaged, one has to provide first the alpha-value and then to choose "Integral Approach" from the pop-up menu.  
 * The 3D view can be improved by choosing a suitable Azimuth and Elevation parameters by filling the text-boxes.
 * The toolbar allows zoom-in/zoom-out, 3D-rotations, enabling the color-bar. 
+* In the axes-system it is represented the regular grid corresponding to the point cloud, and the color corresponds to the chosen curvature/method.
 
 **Correlations / Absolute Errors**
-
-
+* One has to choose the type of curvature (Gaussian/mean) and the numerical descriptor considered (correlations / absolute errors). 
+* In the axes-system it is represented the variation of the descriptor for the levels of resolution indicated, by taking into account the methods considered for comparisons and the reference method. 
 ***
 ## 3. Code - main function for computing curvatures. 
