@@ -44,7 +44,8 @@ Besides the input data, two types of parameters have to be indicated:
 
 ### 2.3. Curvatures
 
-By pressing the button _Compute!_ of the Curvatures panel, the main computation is realized, by calling the function [computeCurvatures](https://github.com/mihaistupariu/CurvaturesProject/blob/master/computeCurvatures.m). Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed' will appear in the console situated below the Curvatures panel.
+By pressing the button _Compute!_ of the Curvatures panel, the main computation is realized, by calling the function [computeCurvatures](https://github.com/mihaistupariu/CurvaturesProject/blob/master/computeCurvatures.m). 
+Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed!' will appear in the console situated below the Curvatures panel.
 
 If the option 'Yes' is checked in the 'Write to file' panel, the matrices with the values of curvatures will be written as .txt files in the workspace. 
 
