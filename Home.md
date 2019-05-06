@@ -33,7 +33,7 @@ The Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/Curv
 ### Input data
 One firstly has to provide the input data to be processed:
 
-* Press the button Load file for uploading, from the current directory, a file with the 3D point cloud (x,y,z format). The file has to be a plain text file, with no header.
+* Press the button _Load file_ for uploading, from the current directory, a file with the 3D point cloud (x,y,z format). The file has to be a plain text file, with no header.
 * Provide the x and y limits indicating the subset of the point cloud to be considered. Alternatively, one can chose the implicit limits of the point cloud by checking this option.
 
 ### Parameters
@@ -43,6 +43,8 @@ Besides the input data, two types of parameters have to be indicated:
 * The value(s) of the alpha-factor, used in the Integral Approach method. 
 
 ### Curvatures
+
+By pressing the button _Compute !_ of the Curvatures panel, the main computation is realized. Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed' will appear in the console situated below the Curvatures panel.
 
 ### Correlations / Absolute Errors
 
