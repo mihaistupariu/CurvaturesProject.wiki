@@ -30,26 +30,27 @@ The code was developed with Matlab R2014b.
 
 The user can run directly the Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) (provided that all other scripts are saved in the same folder). The GUI is structured in five panels:
 
-### Input data
+### 2.1. Input data
 One firstly has to provide the input data to be processed:
 
 * Press the button _Load file_ for uploading, from the current directory, a file with the 3D point cloud (x,y,z format). The file has to be a plain text file, with no header.
 * Provide the x and y limits indicating the subset of the point cloud to be considered. Alternatively, one can chose the implicit limits of the point cloud by checking this option.
 
-### Parameters
+### 2.2. Parameters
 Besides the input data, two types of parameters have to be indicated:
 
 * The cell sizes. One has to provide a sequence of (floating points) numbers. Each of them represents a cell size for which the mechanism presented in the paper is applied. It is desirable that the values are suitable for the size of the input point cloud. After entering the values, one has to press 'Enter'; the sorted values will be listed in the console.   
 * The value(s) of the alpha-factor, used in the Integral Approach method. One has to provide a sequence of (floating points) numbers. After entering the values, one has to press 'Enter'; the vector of alpha-values will be listed in the console.
 
-### Curvatures
+### 2.3. Curvatures
 
-By pressing the button _Compute!_ of the Curvatures panel, the main computation is realized. Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed' will appear in the console situated below the Curvatures panel.
+By pressing the button _Compute!_ of the Curvatures panel, the main computation is realized, by calling the function. Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed' will appear in the console situated below the Curvatures panel.
 
-### Correlations / Absolute Errors
+If the option 'Yes' is checked in the 'Write to file' panel, two matrices will be written as variables. 
 
-### Graphics
+### 2.4. Correlations / Absolute Errors
+
+### 2.5. Graphics
 
 ***
-
-## 3. Code 
+## 3. Code - main function for computing curvatures. 
