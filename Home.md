@@ -28,7 +28,7 @@ The code was developed with Matlab R2014b.
 
 ## 2. Graphical User Interface 
 
-The user can run directly the Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) (provided that all other scripts are saved in the same folder). The GUI is structured in five panels:
+The user can directly run the Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) (provided that all other scripts are saved in the same folder). The GUI is structured in five panels:
 
 ### 2.1. Input data
 One firstly has to provide the input data to be processed:
@@ -47,9 +47,18 @@ Besides the input data, two types of parameters have to be indicated:
 By pressing the button _Compute!_ of the Curvatures panel, the main computation is realized, by calling the function [computeCurvatures](https://github.com/mihaistupariu/CurvaturesProject/blob/master/computeCurvatures.m). 
 Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed!' will appear in the console situated below the Curvatures panel.
 
-If the option 'Yes' is checked in the 'Write to file' panel, the matrices with the values of curvatures will be written as .txt files in the workspace. 
+If the option 'Yes' is checked in the 'Write to file' panel, the matrices with the values of curvatures will be written as .txt files in the work-space. 
 
 ### 2.4. Correlations / Absolute Errors
+The panel enables the comparison between curvature methods by using two numerical descriptors: (i) the correlation coefficient; (ii) the absolute error (see the paper for definitions and references). It is structured as follows.
+
+* The left side of the panel: the methods used throughout the paper. 
+* The central part "Choose": by checking the box corresponding to a method, that method is considered for comparisons. In the case of the integral approach, one has to fill the alpha-values to be taken into account in the editable box.  
+* The right side of the panel "Reference": by checking a method, it is considered as 'reference' for computing the correlations / absolute error. In the case of the integral approach, one needs to provide the alpha-value directly in the box - it is expected that the value is consistent, otherwise the last checked method is considered as reference.
+
+
+
+
 
 ### 2.5. Graphics
 
