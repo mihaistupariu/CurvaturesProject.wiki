@@ -1,6 +1,6 @@
 Welcome to the CurvaturesProject wiki!
 
-## General description
+## 1. General description
 
 The aim of the project is to provide a tool for assessing and comparing approaches for computing the Gaussian and the mean curvature for triangle meshes derived from point clouds. This is the software support of the paper _Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data_.
 
@@ -26,7 +26,7 @@ The code was developed with Matlab R2014b.
  
 ***
 
-## Graphical User Interface 
+## 2. Graphical User Interface 
 
 The user can run directly the Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) (provided that all other scripts are saved in the same folder). The GUI is structured in five panels:
 
@@ -52,4 +52,4 @@ By pressing the button _Compute!_ of the Curvatures panel, the main computation 
 
 ***
 
-## Code 
+## 3. Code 
