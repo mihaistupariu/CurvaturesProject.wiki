@@ -65,7 +65,7 @@ If the option 'Yes' is checked in the 'Write to file' panel, the matrices with t
 
 The Graphics panel enables both the representation of (i) the values of a single curvatures for a selected level of resolution and of (ii) evolution of correlations / absolute errors across the range of resolutions considered.
 
-1. Single curvature. 
+**Single curvature. **
 * One has to choose first the cell size (in the edit-box situated in the right side). 
 * From the pop-up menus one can choose the type of curvature (Gaussian/mean) and the method to be considered. 
 * If the Integral Approach is envisaged, one has to provide first the alpha-value and then to choose "Integral Approach" from the pop-up menu.  
