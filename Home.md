@@ -2,9 +2,9 @@ Welcome to the CurvaturesProject wiki!
 
 ## General description
 
-The aim of the project is to provide a tool for computing and comparing several curvature methods in the case of triangle meshes derived from point clouds. This is the software support of the paper _Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data_.
+The aim of the project is to provide a tool for assessing and comparing approaches for computing the Gaussian and the mean curvature for triangle meshes derived from point clouds. This is the software support of the paper _Discrete curvatures of triangular meshes that approximate smooth surfaces: The case of digital terrain data_.
 
-The methods implemented are (see the accompanying paper for references): 
+The methods, allowing the computation of  implemented are (see the paper for references): 
 
 1. The Gauss-Bonnet scheme (1) 
 2. The Gauss-Bonnet scheme (2)
@@ -14,11 +14,11 @@ The methods implemented are (see the accompanying paper for references):
 6. The Normal Cycle Method
 7. The Integral Approach
 
-Besides the methods for triangle meshes, the application provides values for curvatures for the associated regular grids.
+Besides the methods for triangle meshes, the application provides values for curvatures of the associated regular grids.
 
 The package provides two functionalities:
 
-* to compute and to represent graphically each curvature by considering the methods listed above;
+* to compute and to represent graphically the values for each curvature by considering the methods listed above;
 * to compare the curvatures by computing two numerical descriptors: (i) the correlation coefficient; (ii) the absolute error
 
 The code was developed with Matlab R2014b. 
@@ -28,7 +28,7 @@ The code was developed with Matlab R2014b.
 
 ## Graphical User Interface 
 
-The Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) is structured in five panels:
+The user can run directly the Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) (provided that all other scripts are saved in the same folder). The GUI is structured in five panels:
 
 ### Input data
 One firstly has to provide the input data to be processed:
@@ -39,12 +39,12 @@ One firstly has to provide the input data to be processed:
 ### Parameters
 Besides the input data, two types of parameters have to be indicated:
 
-* The cell sizes .   
-* The value(s) of the alpha-factor, used in the Integral Approach method. 
+* The cell sizes. One has to provide a sequence of (floating points) numbers. Each of them represents a cell size for which the mechanism presented in the paper is applied. It is desirable that the values are suitable for the size of the input point cloud. After entering the values, one has to press 'Enter'; the sorted values will be listed in the console.   
+* The value(s) of the alpha-factor, used in the Integral Approach method. One has to provide a sequence of (floating points) numbers. After entering the values, one has to press 'Enter'; the vector of alpha-values will be listed in the console.
 
 ### Curvatures
 
-By pressing the button _Compute !_ of the Curvatures panel, the main computation is realized. Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed' will appear in the console situated below the Curvatures panel.
+By pressing the button _Compute!_ of the Curvatures panel, the main computation is realized. Depending on the size of the point cloud, on the number of cell sizes considered and of the alpha-values, this might take some time. When all computations are finished, the message 'Curvatures computed' will appear in the console situated below the Curvatures panel.
 
 ### Correlations / Absolute Errors
 
