@@ -56,8 +56,9 @@ The panel enables the comparison between curvature methods by using two numerica
 * The central part "Choose": by checking the box corresponding to a method, that method is considered for comparisons. In the case of the integral approach, one has to fill the alpha-values to be taken into account in the editable box.  
 * The right side of the panel "Reference": by checking a method, it is considered as 'reference' for computing the correlations / absolute error. In the case of the integral approach, one needs to provide the alpha-value directly in the box - it is expected that the value is consistent, otherwise the last checked method is considered as reference.
 
+By pressing the button _Compute!_ of the Correlations / Absolute Errors panel, the computation of the numerical descriptors is realized, by calling the function [computeCorrelationVector](https://github.com/mihaistupariu/CurvaturesProject/blob/master/computeCorrelationVector.m). When all computations are finished, the message 'Correlations computed!' will appear in the console situated below the Curvatures panel.
 
-
+If the option 'Yes' is checked in the 'Write to file' panel, the matrices with the values of curvatures will be written as .xlsx files in the work-space. 
 
 
 ### 2.5. Graphics
