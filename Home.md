@@ -31,12 +31,16 @@ The code was developed with Matlab R2014b.
 The Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) is structured in five panels:
 
 ### Input data
-One provides the data that has to be processed:
+One firstly has to provide the input data to be processed:
 
 * Press the button Load file for uploading, from the current directory, a file with the 3D point cloud (x,y,z format). The file has to be a plain text file, with no header.
 * Provide the x and y limits indicating the subset of the point cloud to be considered. Alternatively, one can chose the implicit limits of the point cloud by checking this option.
 
 ### Parameters
+Besides the input data, two types of parameters have to be indicated:
+
+* The cell sizes .   
+* The value(s) of the alpha-factor, used in the Integral Approach method. 
 
 ### Curvatures
 
