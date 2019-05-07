@@ -79,16 +79,4 @@ The Graphics panel enables both the representation of (i) the values of a single
 
 *** 
 
-## 3. Back-end: code and functionalities
-
-### 3.1. The pre-processing stage - preparation of the triangle mesh
-The aim of this stage is to generate a triangle mesh on the basis input data (point cloud and x,y-limits) is 
-
-
-### 3.2. Curvature computation
-
-
-### 3.3. Correlations / Absolute Errors
-
-### 3.4. Graphics
 
