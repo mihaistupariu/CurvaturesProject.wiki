@@ -26,7 +26,7 @@ The code was developed with Matlab R2014b.
  
 ***
 
-## 2. Graphical User Interface 
+## 2. The Graphical User Interface 
 
 The user can directly run the Graphical User Interface ([main_GUI.m](https://github.com/mihaistupariu/CurvaturesProject/blob/master/main_GUI.m)) (provided that all other scripts are saved in the same folder). The GUI is structured in five panels:
 
@@ -76,4 +76,19 @@ The Graphics panel enables both the representation of (i) the values of a single
 **Correlations / Absolute Errors**
 * One has to choose the type of curvature (Gaussian/mean) and the numerical descriptor considered (correlations / absolute errors). 
 * In the axes-system it is represented the variation of the descriptor for the levels of resolution indicated, by taking into account the methods considered for comparisons and the reference method. 
+
 *** 
+
+## 3. Back-end: code and functionalities
+
+### 3.1. The pre-processing stage - preparation of the triangle mesh
+The aim of this stage is to generate a triangle mesh on the basis input data (point cloud and x,y-limits) is 
+
+
+### 3.2. Curvature computation
+
+
+### 3.3. Correlations / Absolute Errors
+
+### 3.4. Graphics
+
