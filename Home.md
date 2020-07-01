@@ -36,7 +36,7 @@ The user can directly run the Graphical User Interface ([main_GUI.m](https://git
 One firstly has to provide the input data to be processed:
 
 * Choose the data type. Two choices are possible: (i) point cloud, (ii) smooth surface. Depending on this choice, one needs to provide a suitable data set at the next step.
-* Press the button _Load file_ for uploading, from the current directory: For choice (i) a file with the 3D point cloud (x,y,z format). The file has to be a plain text file, with no header. For choice (ii) a plain text file with the smooth function choice and its partial derivatives, by using the syntax of Matlab. **For choice (ii) the file _0_function.txt_ can be found in the folder with scripts**.
+* Press the button _Load file_ for uploading, from the current directory: For choice (i) a file with the 3D point cloud (x,y,z format). The file has to be a plain text file, with no header. For choice (ii) a plain text file with the smooth function choice and its partial derivatives, by using the syntax of Matlab. **As an example for choice (ii) the file _0_function.txt_ can be found in the folder with scripts**.
 * Provide the x and y limits indicating: for (i) the subset of the point cloud to be considered; for (ii) the range of x and y. Alternatively, for (i) one can chose the implicit limits of the point cloud by checking this option.
 
 ### 2.2. Parameters
